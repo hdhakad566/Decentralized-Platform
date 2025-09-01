@@ -1,0 +1,402 @@
+/* Dashboard Container */
+.dashboard-container {
+  display: flex;
+  min-height: 100vh;
+  background-color: #181818;
+  color: #fff;
+  padding: 20px;
+  justify-content: space-between;
+}
+
+/* Left Sidebar */
+/* Main Content */
+.main-content {
+    flex: 1;
+  padding: 20px;
+  background-color: #232323;
+  margin-left: 0;  /* Left sidebar removed */
+  margin-right: 320px; /* Adjusted for right sidebar */
+}
+
+.epg-cards-container {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.epg-card {
+  background-color: #2a2a2a;
+  padding: 15px;
+  border-radius: 8px;
+  flex: 1;
+  min-width: 230px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.epg-header h4 {
+  color: #fff;
+}
+
+.epg-meta p {
+  color: #bbb;
+  font-size: 0.9rem;
+}
+
+.epg-graph {
+  margin-top: 15px;
+  height: 150px; /* You can adjust based on the size of the graph */
+}
+
+.epg-actions {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 10px;
+}
+
+.epg-actions svg {
+  color: #4caf50;
+  cursor: pointer;
+  font-size: 1.5rem;
+}
+
+.epg-actions svg:hover {
+  color: #45a049;
+}
+
+/* Right Sidebar */
+.sidebar.right-sidebar {
+  width: 320px;
+  background-color: #1c1c1c;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  position: fixed;
+  top: 0;
+  right: 0;
+  height: 100%;
+  overflow-y: auto;
+}
+
+.right-sidebar h2 {
+  font-size: 1.6rem;
+  color: #fff;
+  margin-bottom: 20px;
+}
+
+.sidebar-buttons {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.sidebar-buttons button {
+  background-color: #4caf50;
+  color: #fff;
+  padding: 10px;
+  border: none;
+  cursor: pointer;
+  text-align: center;
+  font-size: 1rem;
+  border-radius: 5px;
+  width: 100%;
+}
+
+.sidebar-buttons button:hover {
+  background-color: #45a049;
+}
+
+/* Account Details Section */
+.account-detail-section {
+  margin-top: 20px;
+}
+
+.account-detail-section .form-group {
+  margin-bottom: 15px;
+}
+
+.account-detail-section label {
+  display: block;
+  font-size: 1rem;
+  color: #bbb;
+  margin-bottom: 5px;
+}
+
+.account-detail-section input {
+  width: 100%;
+  padding: 10px;
+  background-color: #333;
+  border: 1px solid #444;
+  color: #fff;
+  font-size: 1rem;
+  border-radius: 5px;
+}
+
+.account-detail-section .tags {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.account-detail-section .tags label {
+  font-size: 0.9rem;
+  color: #bbb;
+}
+
+.account-detail-section .verification-status {
+  display: flex;
+  align-items: center;
+  font-size: 1rem;
+}
+
+.account-detail-section .verification-status svg {
+  margin-right: 5px;
+  color: #4caf50;
+}
+
+.account-detail-section input[type="range"] {
+  width: 100%;
+  margin-top: 10px;
+}
+
+.account-detail-section span {
+  font-size: 0.9rem;
+  color: #bbb;
+}
+
+/* Personal Information Section */
+.personal-information-section {
+  margin-top: 20px;
+}
+
+/* Personal Information Section */
+.personal-information-section {
+  margin-top: 20px;
+}
+
+.performance-module {
+  background-color: #2a2a2a;
+  padding: 15px;
+  margin-bottom: 20px;
+  border-radius: 8px;
+}
+
+.performance-module h4 {
+  color: #fff;
+}
+
+.performance-module p {
+  color: #bbb;
+  font-size: 1rem;
+}
+
+.journey-info {
+  margin-top: 20px;
+}
+
+.journey-info h4 {
+  color: #fff;
+}
+
+.journey-info ul {
+  padding-left: 20px;
+  color: #bbb;
+}
+
+.journey-info li {
+  margin-bottom: 10px;
+  font-size: 1rem;
+}
+
+.epg-card {
+  background-color: #2a2a2a;
+  padding: 15px;
+  border-radius: 8px;
+  margin-top: 20px;
+}
+
+.epg-card h4 {
+  color: #fff;
+}
+
+.complete-profile-btn,
+.browse-epgs-btn {
+  background-color: #4caf50;
+  color: #fff;
+  padding: 10px;
+  border: none;
+  cursor: pointer;
+  text-align: center;
+  font-size: 1rem;
+  border-radius: 5px;
+  width: 100%;
+  margin-top: 10px;
+}
+
+.complete-profile-btn:hover,
+.browse-epgs-btn:hover {
+  background-color: #45a049;
+}
+/* Pagination Button (Left and Right Arrows) */
+/* Pagination Container */
+.pagination-controls {
+  display: flex;
+  justify-content: right;
+  margin-top: 20px;
+  gap: 15px;
+}
+
+/* Pagination Button */
+.pagination-button {
+  background-color: #4caf50;
+  color: #fff;
+  padding: 10px 20px;
+  border: none;
+  cursor: pointer;
+  text-align: center;
+  font-size: 1rem;
+  border-radius: 5px;
+  transition: background-color 0.3s;
+  width: 150px;
+}
+
+.pagination-button:hover {
+  background-color: #45a049;
+}
+
+.pagination-button:disabled {
+  background-color: #333;
+  cursor: not-allowed;
+}
+/* Discover Header */
+.discover-header {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.discover-header h2 {
+  font-size: 2rem;
+  color: #fff;
+  margin-bottom: 5px;
+}
+
+.discover-header p {
+  font-size: 1rem;
+  color: #bbb;
+  margin-bottom: 20px;
+}
+
+/* Search Bar */
+.search-container {
+  margin-top: 30px;
+  display: flex;
+  justify-content: center;
+}
+
+.search-bar {
+  background-color: #333;
+  color: #fff;
+  padding: 10px 20px;
+  border: 1px solid #444;
+  border-radius: 5px;
+  width: 80%;
+  max-width: 400px;
+}
+
+
+/* Media Queries for Responsive Design */
+
+/* Mobile View */
+@media (max-width: 768px) {
+  .dashboard-container {
+    flex-direction: column;
+    padding: 15px;
+  }
+
+  .main-content {
+    margin-right: 0;
+    margin-left: 0;
+  }
+
+  /* EPG Cards layout for mobile view */
+  .epg-cards-container {
+    flex-direction: column;
+    gap: 10px;
+    align-items: center;
+  }
+
+  .epg-card {
+    width: 100%;
+  }
+
+  /* Pagination Buttons for mobile */
+  .pagination-controls {
+    justify-content: center;
+  }
+
+  
+  .pagination-button {
+    width: 100%;
+  }
+
+  /* Sidebar - Mobile layout */
+  .sidebar.right-sidebar {
+    position: relative;
+    width: 100%;
+    margin-top: 20px;
+  }
+
+  .search-bar {
+    width: 90%;
+    max-width: 350px;
+  }
+}
+
+/* Tablet View (Between 768px and 1024px) */
+@media (min-width: 768px) and (max-width: 1024px) {
+  .dashboard-container {
+    flex-direction: column;
+    padding: 15px;
+  }
+
+  .main-content {
+    margin-right: 0;
+  }
+
+  /* Adjusting the cards for tablet view */
+  .epg-cards-container {
+    flex-direction: row;
+    justify-content: space-between;
+  }
+
+  .epg-card {
+    flex: 1 1 48%;
+    margin-bottom: 20px;
+  }
+
+  /* Pagination Controls */
+  .pagination-controls {
+    justify-content: center;
+  }
+
+  .search-bar {
+    width: 80%;
+    max-width: 400px;
+  }
+}
+
+/* Larger Screens */
+@media (min-width: 1024px) {
+  .dashboard-container {
+    flex-direction: row;
+    justify-content: space-between;
+  }
+
+  .epg-cards-container {
+    flex-wrap: wrap;
+  }
+
+  .epg-card {
+    flex: 1;
+    min-width: 230px;
+  }
+}
